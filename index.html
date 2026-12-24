@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>APL 2027 Auction Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <p class="season">SEASON 4 • 2027</p>
+    <h1>AAMTAR PREMIER LEAGUE</h1>
+    <h2>PLAYER AUCTION REGISTRATION</h2>
+    <p>📍 Gobindadih | 📅 10–20 March 2027</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Player Registration</h2>
+      <form id="registrationForm">
+        <label>Full Name
+          <input name="full_name" required maxlength="80">
+        </label>
+        <label>Mobile / WhatsApp Number
+          <input name="phone" type="tel" required placeholder="10 digit number">
+        </label>
+        <label>Village / Area
+          <input name="area" required maxlength="100">
+        </label>
+        <label>Age
+          <input name="age" type="number" min="13" max="70" required>
+        </label>
+        <label>Playing Role
+          <select name="playing_role" required>
+            <option value="">Select role</option>
+            <option>Batsman</option>
+            <option>Bowler</option>
+            <option>All-rounder</option>
+            <option>Wicket-keeper</option>
+          </select>
+        </label>
+        <label class="consent">
+          <input type="checkbox" required>
+          I agree to receive tournament registration updates.
+        </label>
+        <button id="submitBtn">Submit Registration</button>
+        <p id="message" role="status"></p>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Registered Players</h2>
+      <button type="button" id="refreshBtn" class="secondary">Refresh List</button>
+      <div id="players">Loading players…</div>
+    </section>
+  </main>
+
+  <footer>Aamtar Premier League • Official Registration</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>APL Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <h1>APL ADMIN DASHBOARD</h1>
+    <p>Authorized administrators only</p>
+  </header>
+
+  <main style="display:block;max-width:850px">
+    <section class="card">
+      <h2>Admin Login</h2>
+      <form id="loginForm">
+        <label>Email<input id="email" type="email" required></label>
+        <label>Password<input id="password" type="password" required></label>
+        <button>Login</button>
+        <p id="loginMessage"></p>
+      </form>
+      <button id="logoutBtn" class="secondary" type="button">Logout</button>
+    </section>
+
+    <section class="card">
+      <h2>Player Registrations</h2>
+      <button id="loadBtn" class="secondary" type="button">Load Registrations</button>
+      <div id="adminRows"></div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
