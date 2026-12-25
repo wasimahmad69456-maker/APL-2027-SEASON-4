@@ -11,12 +11,12 @@
   "theme_color": "#123b70",
   "icons": [
     {
-      "src": "/APL-2027-SEASON-4/icons/icon-192.png",
+      "src": "/APL-2027-SEASON-4/icon-192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "/APL-2027-SEASON-4/icons/icon-512.png",
+      "src": "/APL-2027-SEASON-4/icon-512.png",
       "sizes": "512x512",
       "type": "image/png"
     }
