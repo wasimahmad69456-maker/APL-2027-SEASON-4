@@ -1,0 +1,24 @@
+
+{
+  "id": "/APL-2027-SEASON-4/",
+  "name": "APL 2027 Cricket League",
+  "short_name": "APL 2027",
+  "description": "APL 2027 cricket league player registration, teams, matches and points table.",
+  "start_url": "/APL-2027-SEASON-4/",
+  "scope": "/APL-2027-SEASON-4/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#123b70",
+  "icons": [
+    {
+      "src": "/APL-2027-SEASON-4/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/APL-2027-SEASON-4/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
